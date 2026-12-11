@@ -1,2 +1,2 @@
-# bloom-cast
+# bloomcast
 A machine learning platform for phenological forecasting and seasonal bloom prediction. 
